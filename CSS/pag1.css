@@ -1,0 +1,17 @@
+h1,h2,h3,.para{
+    color: red;
+}
+
+
+#head1{
+    background-color: aqua;
+}
+#head2{
+    background-color: greenyellow;
+}
+#head3{
+    background-color: grey;
+}
+.para{
+    background-color: black;
+}

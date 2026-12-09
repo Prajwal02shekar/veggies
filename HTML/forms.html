@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form>
+        <fieldset>
+            <legend>Prajwal</legend>
+            <label for="user">Username:</label>
+            <input type="text" id="user" placeholder="Enter Your Username" name="username"
+                value="Prajwal Revanna"><br><br>
+            <label for="pwd">Password:</label>
+            <input type="password" id="pwd" placeholder="Enter Your Password" name="password"><br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="abc@gmail.com"><br><br>
+            <label for="phNum">Ph Number</label>
+            <input type="tel" minlength="10" maxlength="10" id="phNum" name="phNum"
+                placeholder="Enter ph Number"><br><br>
+            <label for="gender">Select Gender</label>
+            <input type="radio" id="gender" name="gender" value="Male">Male
+            <input type="radio" id="gender" name="gender" value="Female">Female
+            <input type="radio" id="gender" name="gender" value="Others">Others
+            <br><br>
+            <label for="course">Select Course:</label>
+            <input type="checkbox" name="course" id="course" checked value="Java">Java
+            <input type="checkbox" name="course" id="course" value="Python">Python
+            <input type="checkbox" name="course" id="course" value="MERN">MERN
+            <input type="checkbox" name="course" id="course" value="MEAN">MEAN
+            <br><br>
+            <label for="age">Age:</label>
+            <input type="number" id="age" min="18" max="24" name="age" placeholder="Enter Age"><br><br>
+            <label for="dob">DOB:</label>
+            <input type="datetime-local" id="dob" name="dob"><br><br>
+            <label for="range">Select Price range</label>
+            <input type="range" min="10000" max="20000"  name="pricerange"><br><br>
+            <label for="states">Select State</label>
+            <select name="states" id="states">
+                <option value="">------</option>
+                <option value="Karnataka">Karnataka</option>
+                <option value="Tamil Nadu">Tamil Nadu</option>
+                <option value="Andra Pradesh">Andra Pradesh</option>
+                <option value="Goa">Goa</option>
+                <option value="Kerla">Kerla</option>
+            </select>
+            <br><br>
+            <label for="address">Enter Address:</label>
+            <textarea name="address" rows="3" cols="25" id="address"></textarea><br><br>
+            <label for="file">Uplode Something</label>
+            <input type="file" name="file" id="file"><br><br>
+            <button>Submit</button>
+            <button>Cancel</button>
+        </fieldset>
+    </form>
+</body>
+
+</html>

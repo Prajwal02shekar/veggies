@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            height: 100px;
+            width: 100px;
+            background-color: fuchsia;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            /* transform: translateX(200px); */
+            /* transform: translateY(50px); */
+            /* transform: translate(100px ,150px); */
+
+            /* transform: scaleX(0.5); */
+            /* transform: scaleY(0.6); */
+            /* transform: scale(2,0.5); */
+
+
+            /* transform: skewX(30deg); */
+            /* transform: skewY(25deg); */
+            /* transform: skew(45deg,60deg); */
+
+
+            /* transform: rotateX(65deg); */
+            /* transform: rotateY(359deg); */
+            /* transform: rotate(-360deg); */
+
+
+            /* transition-property: all;
+            transition-duration: 5s;
+            transition-timing-function: linear;
+            transition-delay: 1s; */
+            
+            transition: all 3s linear ;
+        }
+
+        div:hover{
+            /* transform: translate(100px ,150px); */
+            /* transform: scale(2,0.5); */
+            border-radius: 50%;
+            transform: rotate(360deg) translate(100px,50px) scale(0.5);
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        Sakshi
+    </div>
+</body>
+
+</html>

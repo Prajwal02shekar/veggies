@@ -1,0 +1,29 @@
+h2 {
+    color: greenyellow;
+    background-color: cornflowerblue;
+}
+
+p {
+    background-color: chocolate;
+    color: aliceblue;
+}
+
+
+
+/* 
+
+Simple Selector
+Combinator Selector
+Pseudo Class Selector
+Pseudo Element Selector
+Attribute Selector
+*/
+
+/* Simple Selector
+
+ -> id selector     -> #
+ -> class selector  -> .
+ -> tagname selector -> h2
+ -> grouping selector -> ,
+ -> universal selector -> *
+*/

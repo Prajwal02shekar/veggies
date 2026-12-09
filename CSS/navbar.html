@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        #navbarContainer {
+            height: 70px;
+            width: 100%;
+            background-color: orchid;
+            display: flex;
+        }
+
+        .logoBlock {
+            flex-basis: 15%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logoBlock img {
+            height: 60px;
+            width: 60px;
+            border-radius: 50%;
+        }
+
+        .menuItemBlock {
+            height: 70px;
+            flex-basis: 85%;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+        }
+        .menuItemBlock a{
+            text-decoration: none;
+            font-size: 20px;
+            color: aliceblue;
+        }
+        .menuItemBlock a:hover{
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+    <nav id="navbarContainer">
+        <aside class="logoBlock">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGCYLwGPaquvLkAOU8UkcMSWjGgKS6isHy-Wo3MFracwdZFCk43lYv_Fc&s=10"
+                alt="">
+        </aside>
+        <aside class="menuItemBlock">
+            <a href="#">Home Page</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Menu</a>
+            <a href="#">Details</a>
+        </aside>
+    </nav>
+</body>
+
+</html>
