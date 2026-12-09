@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./HomePage.css">
+</head>
+
+<body>
+    <nav class="navbarContainer">
+        <aside class="logo">
+            <h2>Logo</h2>
+        </aside>
+        <aside class="menu">
+            <a href="./HomePage.html">Home</a>
+        </aside>
+        <aside class="profileBlock">
+            <img src="" id="profile" alt="">
+            <a href="./cart.html">Cart <span id="cartCount">[]</span></a>
+            <button id="logoutBtn" onclick="logout()">Logout</button>
+        </aside>
+    </nav>
+
+    <section class="cartConatiner">
+        <h2>Your Cart Items</h2>
+        <aside id="cartItems"></aside>
+    </section>
+
+
+    <section class="cartSummary">
+        <h2 id="total">Total Price:</h2>
+        <button>Clear Cart</button>
+        <button>Checkout</button>
+    </section>
+</body>
+<script src="./cart.js"></script>
+
+</html>

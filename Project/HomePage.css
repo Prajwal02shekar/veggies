@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, "Segoe UI", sans-serif;
+    background: #f5f8f2;
+    color: #1f2d1f;
+}
+
+.navbarContainer {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 32px;
+    background: #1f5c36;
+    color: #fff;
+}
+
+.menu,
+.profileBlock {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+.navbarContainer a {
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+.navbarContainer a:hover {
+    background: #2f7a4a;
+}
+
+#profile {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #fff;
+    background: #cfe3d4;
+}
+
+#cartCount {
+    font-weight: 700;
+    color: #ffd45c;
+}
+
+#logoutBtn,
+#productContainer button {
+    border: none;
+    border-radius: 6px;
+    padding: 9px 16px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#logoutBtn {
+    background: #ffd45c;
+    color: #1f2d1f;
+}
+
+#productContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 32px;
+}
+
+#productContainer>* {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 14px;
+    background: #fff;
+    border: 1px solid #dce6d8;
+    border-radius: 12px;
+    text-align: center;
+}
+
+#productContainer img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+#productContainer button {
+    margin-top: auto;
+    background: #1f5c36;
+    color: #fff;
+}
+
+#productContainer button:hover {
+    background: #2f7a4a;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #ffd45c;
+    outline-offset: 2px;
+}
+
